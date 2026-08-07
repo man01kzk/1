@@ -1,211 +1,253 @@
-<!-- index.html -->
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Big Bro Эвакуатор — Алматы</title>
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <!-- Styles -->
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Google reCAPTCHA (replace SITE_KEY below) -->
-  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloombridge — Оптовый каталог цветов 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#home"><img src="assets/logo.png" alt="Big Bro Эвакуатор" id="logoImg"></a>
-
-      <nav class="main-nav" id="mainNav">
-        <a href="#home">Главная</a>
-        <a href="#services">Услуги</a>
-        <a href="#prices">Цены</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="btn btn-call" id="mainCallBtn">Вызвать эвакуатор</a>
-        <button class="burger" id="burgerBtn" aria-label="Открыть меню">☰</button>
-      </div>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <section class="hero" id="home" style="background-image: url('assets/hero.jpg')">
-    <div class="hero-inner container">
-      <div class="hero-text reveal">
-        <h1>Эвакуатор в Алматы 24/7 — выезд за 15 минут</h1>
-        <p>От 5000 ₸, без скрытых доплат. Эвакуация авто, мото и спецтехники.</p>
-
-        <div class="hero-cta">
-          <a class="btn btn-primary" id="heroCall">Вызвать эвакуатор</a>
-          <a class="btn btn-ghost" href="#contacts">Контакты</a>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <span class="logo__title">BLOOM BRIDGE</span>
+                <span class="logo__subtitle">FLOWERS FROM CHINA • EST. 2026</span>
+            </div>
+            <div class="header__actions">
+                <a href="https://t.me/bloom_bridge" class="btn-icon telegram" title="Telegram">TG</a>
+                <a href="https://wa.me/79991234567" class="btn-icon whatsapp" title="WhatsApp">WA</a>
+                <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ADVANTAGES -->
-  <section class="section advantages-section">
-    <div class="container">
-      <h2 class="section-title">Почему выбирают Big Bro</h2>
-      <div class="advantages grid">
-        <div class="adv-card reveal">Выезд за 15 минут</div>
-        <div class="adv-card reveal">Работаем 24/7 без выходных</div>
-        <div class="adv-card reveal">Цены от 5 000 ₸, без скрытых доплат</div>
-        <div class="adv-card reveal">Эвакуация легковых, мото и спецтехники</div>
-      </div>
-    </div>
-  </section>
+    <!-- Мобильное выезжающее меню -->
+    <nav class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav__list">
+            <li><a href="#hero" class="nav-link">Главная</a></li>
+            <li><a href="#catalog" class="nav-link">Каталог 2026</a></li>
+            <li><a href="#price" class="nav-link">Прайс-лист</a></li>
+            <li><a href="#steps" class="nav-link">Как мы работаем</a></li>
+            <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+    </nav>
 
-  <!-- SERVICES -->
-  <section class="section" id="services">
-    <div class="container">
-      <h2 class="section-title">Наши услуги</h2>
-      <div class="services grid">
+    <!-- Главный экран (Hero) -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <p class="hero__tag">ОПТОВЫЕ ПОСТАВКИ СВЕЖИХ ЦВЕТОВ</p>
+            <h1 class="hero__title">КАТАЛОГ ПРОДУКЦИИ 2026</h1>
+            <p class="hero__desc">Премиальные свежесрезанные цветы напрямую от производителей Китая со склада в Москве.</p>
+            
+            <div class="hero__features">
+                <div class="feature-item">
+                    <span class="feature-item__icon">✔</span>
+                    <span>Прямые поставки без посредников</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-item__icon">✔</span>
+                    <span>Контроль качества на каждом этапе</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-item__icon">✔</span>
+                    <span>Холодовая логистика и свежесть</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-item__icon">✔</span>
+                    <span>Конкурентные оптовые цены</span>
+                </div>
+            </div>
 
-        <article class="service-card reveal">
-          <img src="assets/icon-car.svg" alt="Легковые" />
-          <h3>Эвакуация легковых авто</h3>
-          <p>Быстро и аккуратно перевозим любые легковые автомобили по городу и области.</p>
-          <a class="btn btn-sm" href="/uslugi/legkovye">Подробнее</a>
-        </article>
-
-        <article class="service-card reveal">
-          <img src="assets/icon-bike.svg" alt="Мото" />
-          <h3>Эвакуация мотоциклов</h3>
-          <p>Профессиональная фиксация и транспортировка мото, квадро и скутеров.</p>
-          <a class="btn btn-sm" href="/uslugi/moto">Подробнее</a>
-        </article>
-
-        <article class="service-card reveal">
-          <img src="assets/icon-truck.svg" alt="Спецтехника" />
-          <h3>Перевозка спецтехники</h3>
-          <p>Тягачи и низкорамные платформы для погрузки спецтехники и грузов.</p>
-          <a class="btn btn-sm" href="/uslugi/spectehnika">Подробнее</a>
-        </article>
-
-        <article class="service-card reveal">
-          <img src="assets/icon-crash.svg" alt="ДТП" />
-          <h3>Помощь при ДТП</h3>
-          <p>Помощь на месте: буксировка, оформление, срочная эвакуация.</p>
-          <a class="btn btn-sm" href="/uslugi/dtp">Подробнее</a>
-        </article>
-
-        <article class="service-card reveal">
-          <img src="assets/icon-region.svg" alt="Регионы" />
-          <h3>Доставка авто из регионов</h3>
-          <p>Перевозка между городами по согласованному тарифу и времени.</p>
-          <a class="btn btn-sm" href="/uslugi/region">Подробнее</a>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- REVIEWS -->
-  <section class="section reviews-section">
-    <div class="container">
-      <h2 class="section-title">Отзывы клиентов</h2>
-
-      <div class="reviews-slider" id="reviewsSlider">
-        <blockquote class="review reveal">
-          <p>Приехали за 10 минут, помогли с буксировкой. Цена как в прайсе — честно.</p>
-          <cite>— А. Нуртазин</cite>
-        </blockquote>
-
-        <blockquote class="review reveal">
-          <p>Очень аккуратно погрузили мотоцикл, рекомендую. Оперативно и вежливо.</p>
-          <cite>— М. Чекмулдин</cite>
-        </blockquote>
-
-        <blockquote class="review reveal">
-          <p>Нужна была перевозка спецтехники — сделали быстро, без вопросов.</p>
-          <cite>— ТОО «СтройСнаб»</cite>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT / FORM -->
-  <section class="section contact-section" id="contacts">
-    <div class="container">
-      <h2 class="section-title">Связаться с нами</h2>
-
-      <div class="contact-grid">
-        <div class="contact-card reveal">
-          <h3>Телефон</h3>
-          <p><a href="tel:+7XXXXXXXXXX" id="phoneLink">+7 (XXX) XXX-XX-XX</a></p>
-
-          <h3>Мессенджеры</h3>
-          <p>
-            <a class="btn btn-sm" id="waLink">WhatsApp</a>
-            <a class="btn btn-sm" id="tgLink">Telegram</a>
-          </p>
-
-          <h3>Email</h3>
-          <p><a href="mailto:info@bigbroevakuator.kz">info@bigbroevakuator.kz</a></p>
+            <div class="hero__buttons">
+                <a href="#catalog" class="btn btn--gold">Смотреть каталог</a>
+                <a href="https://wa.me/79991234567" class="btn btn--outline">Запросить прайс в WhatsApp</a>
+            </div>
         </div>
+    </section>
 
-        <form id="contactForm" class="contact-form reveal" action="/submit.php" method="POST">
-          <label>Имя
-            <input type="text" name="name" id="name" required>
-          </label>
+    <!-- Каталог категорий -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <h2 class="section-title">ПОПУЛЯРНЫЕ КАТЕГОРИИ</h2>
+            <p class="section-subtitle">Минимальная партия — от 1 пачки (20 шт)</p>
 
-          <label>Телефон
-            <input type="tel" name="phone" id="phone" placeholder="+7XXXXXXXXXX" required>
-          </label>
+            <div class="catalog-grid">
+                <!-- Категория 1 -->
+                <div class="category-card">
+                    <div class="category-card__header">
+                        <span class="category-card__num">01</span>
+                        <h3 class="category-card__title">РОЗЫ</h3>
+                    </div>
+                    <div class="category-card__body">
+                        <ul class="flower-list">
+                            <li><span>Red Rose</span> <strong>50 / 60 / 70 см</strong></li>
+                            <li><span>Pink Rose</span> <strong>60 / 70 см</strong></li>
+                            <li><span>White Rose</span> <strong>60 см</strong></li>
+                            <li><span>Cream & Peach</span> <strong>60 / 70 см</strong></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/79991234567?text=Здравствуйте,%20интересуют%20оптовые%20цены%20на%20Розы" class="category-card__btn">Заказать в WhatsApp →</a>
+                </div>
 
-          <label>Тип авто
-            <select name="type" id="type">
-              <option value="legkovoe">Легковое</option>
-              <option value="moto">Мото</option>
-              <option value="spectehnika">Спецтехника</option>
-              <option value="other">Другое</option>
-            </select>
-          </label>
+                <!-- Категория 2 -->
+                <div class="category-card">
+                    <div class="category-card__header">
+                        <span class="category-card__num">02</span>
+                        <h3 class="category-card__title">ЭУСТОМА</h3>
+                    </div>
+                    <div class="category-card__body">
+                        <ul class="flower-list">
+                            <li><span>Белая / Розовая</span> <strong>70 см</strong></li>
+                            <li><span>Лавандовая</span> <strong>70 см</strong></li>
+                            <li><span>Махровые сорта</span> <strong>70 см</strong></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/79991234567?text=Здравствуйте,%20интересуют%20оптовые%20цены%20на%20Эустому" class="category-card__btn">Заказать в WhatsApp →</a>
+                </div>
 
-          <!-- reCAPTCHA placeholder: replace SITE_KEY with real key -->
-          <div class="g-recaptcha" data-sitekey="REPLACE_WITH_SITE_KEY" data-size="invisible"></div>
+                <!-- Категория 3 -->
+                <div class="category-card">
+                    <div class="category-card__header">
+                        <span class="category-card__num">03</span>
+                        <h3 class="category-card__title">ХРИЗАНТЕМЫ</h3>
+                    </div>
+                    <div class="category-card__body">
+                        <ul class="flower-list">
+                            <li><span>Одноголовые</span> <strong>60 см</strong></li>
+                            <li><span>Кустовые / Сантини</span> <strong>60 см</strong></li>
+                            <li><span>Зеленые сорта</span> <strong>60 см</strong></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/79991234567?text=Здравствуйте,%20интересуют%20оптовые%20цены%20на%20Хризантемы" class="category-card__btn">Заказать в WhatsApp →</a>
+                </div>
 
-          <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                <!-- Категория 4 -->
+                <div class="category-card">
+                    <div class="category-card__header">
+                        <span class="category-card__num">04</span>
+                        <h3 class="category-card__title">ГОРТЕНЗИЯ</h3>
+                    </div>
+                    <div class="category-card__body">
+                        <ul class="flower-list">
+                            <li><span>Белая / Голубая</span> <strong>60 см</strong></li>
+                            <li><span>Розовая / Фиолетовая</span> <strong>60 см</strong></li>
+                            <li><span>Премиум соцветия</span> <strong>5 шт/уп</strong></li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/79991234567?text=Здравствуйте,%20интересуют%20оптовые%20цены%20на%20Гортензию" class="category-card__btn">Заказать в WhatsApp →</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-          <div id="formMsg" class="form-msg" aria-live="polite"></div>
-        </form>
-      </div>
+    <!-- Прайс-лист -->
+    <section class="price" id="price">
+        <div class="container">
+            <h2 class="section-title">ПРАЙС-ЛИСТ (ПРИМЕР)</h2>
+            <p class="section-subtitle">Актуальные оптовые цены зависят от объема закупки</p>
 
+            <div class="table-wrapper">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Цветок</th>
+                            <th>Длина</th>
+                            <th>Упаковка</th>
+                            <th>Цена (уп.)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Роза Red</td><td>50 см</td><td>20 шт</td><td>по запросу</td></tr>
+                        <tr><td>Роза Pink</td><td>60 см</td><td>20 шт</td><td>по запросу</td></tr>
+                        <tr><td>Роза White</td><td>70 см</td><td>20 шт</td><td>по запросу</td></tr>
+                        <tr><td>Эустома</td><td>70 см</td><td>10 шт</td><td>по запросу</td></tr>
+                        <tr><td>Хризантема</td><td>60 см</td><td>10 шт</td><td>по запросу</td></tr>
+                        <tr><td>Гортензия</td><td>60 см</td><td>5 шт</td><td>по запросу</td></tr>
+                        <tr><td>Пион</td><td>60 см</td><td>5 шт</td><td>по запросу</td></tr>
+                        <tr><td>Ранункулюс</td><td>40 см</td><td>10 шт</td><td>по запросу</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="price__footer">
+                <a href="https://t.me/bloom_bridge" class="btn btn--gold">Скачать полный прайс в Telegram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как мы работаем -->
+    <section class="steps" id="steps">
+        <div class="container">
+            <h2 class="section-title">КАК МЫ РАБОТАЕМ</h2>
+            <div class="steps-grid">
+                <div class="step-item">
+                    <span class="step-item__num">1</span>
+                    <h4>Вы оставляете заявку</h4>
+                    <p>Любым удобным способом в мессенджерах</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-item__num">2</span>
+                    <h4>Подбираем цветы</h4>
+                    <p>Лучший ассортимент под ваш запрос и бюджет</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-item__num">3</span>
+                    <h4>Проверка качества</h4>
+                    <p>Контроль на плантации в Китае и на складе</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-item__num">4</span>
+                    <h4>Упаковка</h4>
+                    <p>Профессиональная упаковка для транспортировки</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-item__num">5</span>
+                    <h4>Рефрижератор</h4>
+                    <p>Доставка в строго охлажденном контейнере</p>
+                </div>
+                <div class="step-item">
+                    <span class="step-item__num">6</span>
+                    <h4>Доставка клиенту</h4>
+                    <p>Вы получаете свежие цветы точно в срок</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты и подвал -->
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <h3 class="footer__title">BLOOM BRIDGE</h3>
+                <p>Оптовые поставки свежесрезанных цветов со склада в Москве</p>
+                <p class="footer__address">г. Москва, складской комплекс</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79991234567" class="footer__phone">+7 (999) 123-45-67</a>
+                <a href="mailto:info@bloom-bridge.ru" class="footer__mail">info@bloom-bridge.ru</a>
+                <div class="footer__socials">
+                    <a href="https://t.me/bloom_bridge" class="btn btn--tg">Telegram</a>
+                    <a href="https://wa.me/79991234567" class="btn btn--wa">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2026 Bloombridge. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Плавающие кнопки связи -->
+    <div class="floating-contact">
+        <a href="https://wa.me/79991234567" class="floating-btn wa-float" aria-label="WhatsApp">WhatsApp</a>
+        <a href="https://t.me/bloom_bridge" class="floating-btn tg-float" aria-label="Telegram">Telegram</a>
     </div>
-  </section>
 
-  <!-- MODAL for quick contact (WhatsApp / Telegram) -->
-  <div class="modal" id="quickModal" aria-hidden="true">
-    <div class="modal-content">
-      <button class="modal-close" id="modalClose">✕</button>
-      <h3>Связаться с нами</h3>
-      <p>Выберите мессенджер для быстрого вызова эвакуатора</p>
-      <div class="modal-actions">
-        <a class="btn btn-primary" id="modalWA">WhatsApp</a>
-        <a class="btn btn-secondary" id="modalTG">Telegram</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- SUCCESS ANIMATION (hidden by default) -->
-  <div id="successToast" class="success-toast" aria-hidden="true">
-    <div class="checkmark">✔</div>
-    <p>Заявка отправлена. Мы скоро свяжемся с вами.</p>
-  </div>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2025 Big Bro Эвакуатор — Алматы</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
